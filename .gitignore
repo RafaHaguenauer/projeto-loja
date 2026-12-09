@@ -1,0 +1,7 @@
+node_modules/
+*.log
+!importante.log
+config.json
+.env   
+**/build/    
+Thumbs.db
