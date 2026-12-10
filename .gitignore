@@ -1,7 +1,16 @@
+# dependências
 node_modules/
+
+# logs (exceto o importante.log)
 *.log
 !importante.log
+
+# configurações com senha/chave
 config.json
-.env   
-**/build/    
+.env
+
+# compilados em qualquer nível
+**/build/
+
+# arquivos do sistema
 Thumbs.db
