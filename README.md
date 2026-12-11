@@ -9,3 +9,5 @@ Loja virtual usada na série de vídeos de **Git e GitHub** da disciplina de Ger
 - `carrinho.html`: carrinho de compras
 - `newsletter.html`: cadastro na newsletter
 - `sobre.html`: sobre a loja
+
+ALGO NOVO NO PROJETTO REMOTO
